@@ -1,4 +1,4 @@
-<img width="387" height="257" alt="Screenshot 2026-12-12 174135" src="https://github.com/user-attachments/assets/069b4b44-6ecf-44b1-b288-12225b5a560a" />
+
 # Ex 1:Datatypes-Boolean Expression Evaluation in Python
 
 ## 🎯 Aim
